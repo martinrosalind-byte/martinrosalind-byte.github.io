@@ -1,0 +1,158 @@
+@media(min-width:768px){
+
+html, body{
+	margin:0;
+	height:100%;
+}
+
+body{
+	padding: 30px;
+	color: white;
+}
+
+.title-group{
+	text-align: center;  
+    width: 100%;
+}
+	
+.container1{
+	display:flex;
+	flex-direction:column;	
+	width:max(1100px,100%); 
+	margin:0 auto;
+	justify-content:space-between;
+	padding:20px;
+	border-radius:8px;
+}
+
+
+H1{
+	font-family: "Limelight", sans-serif;
+	font-weight: 400;
+	font-style: normal;
+	color: #4e5659;
+	font-size:31vw;
+	margin:0;
+	overflow: hidden;
+	line-height:0.8;
+}
+
+H4, H4 a{
+	font-family:arial, sans-serif;
+	color: rgba(0,0,0,0.65);
+	font-size:6.5vw;
+	margin:0;
+	overflow: hidden;
+	text-decoration:none;
+	font-weight: 50;
+	letter-spacing:0.06em;
+}
+
+H3{
+	font-family:arial, sans-serif;
+	color: #4e5659;
+	font-size:3.3vw;
+	margin:0;
+	white-space: nowrap;
+	overflow: hidden;
+	text-align:center;
+	text-decoration:none;
+}
+
+H2{
+	font-family:arial, sans-serif;
+	color: #4e5659;
+	font-size:3vw;
+	margin:0.5;
+	white-space: nowrap;
+	overflow: hidden;
+	text-align:center;
+	text-decoration:none;
+}
+
+P{
+	font-family:arial, sans-serif;
+	color: #4e5659;
+	font-size:2.5vw;
+	margin:0.5;
+	white-space: nowrap;
+	overflow: hidden;
+	text-align:center;
+	text-decoration:none;
+}
+
+a.link:hover, a.link:active{
+	font-size:110%;
+	transition: all 0.3s ease-in-out;
+}
+		
+.skills{
+	flex:1;
+	order:1;
+	background-color:#ff009c;
+	margin-bottom:38px;
+}
+
+.experience{
+	flex:1;
+	order:2;
+	background-color:#ff7707;
+	margin-bottom:38px;
+}
+
+.employers{
+	flex:1;
+	order:3;
+	background-color:#ff009c;
+	margin-bottom:38px;
+}
+
+.education{
+	flex:1;
+	order:4;
+	background-color:#ff7707;
+}
+
+.container2{
+	display:flex;
+	flex-direction:column;	
+	width:max(1100px,100%); 
+	margin:0 auto;
+	justify-content:space-between;
+	padding:20px;
+	border-radius:8px;
+	
+}
+
+
+.github{
+	flex:1;
+	background-color:#ff009c;
+	text-align:center;
+}
+
+.github img{
+	width:600px;
+	height:600px;
+	margin:0.5;
+	padding:30px;
+}	
+
+
+.image-container:hover img{
+    transform: scale(1.1);
+	transition: all 0.3s ease-in-out;
+}
+
+.site-footer{
+	font-family:arial, sans-serif;
+	color: black;
+	font-size:2vw;
+	margin:0.5;
+	font-style:italic;
+	white-space: nowrap;
+	overflow: hidden;
+	text-align:center;
+}	
+	
+}
